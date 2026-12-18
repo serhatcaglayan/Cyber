@@ -1,0 +1,41 @@
+# Güvenlik Hijyeni — ASLA Git'e eklenmemesi gereken dosyalar
+*.ovpn
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+.env
+.env.*
+secrets/
+loot/
+
+# Büyük Lab / VM / Adli Bilişim Dosyaları
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.iso
+*.raw
+*.mem
+*.dmp
+*.vmem
+*.pcap
+*.pcapng
+*.evtx
+
+# Wordlistler ve Büyük İkili Dosyalar
+wordlists/
+*.gz
+*.zip
+*.7z
+*.tar
+
+# İşletim Sistemi ve IDE
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
